@@ -1,0 +1,23 @@
+1. Jane’s users identity is in the operations OU
+2. Found that Jane is in the operations OU, but user was supposed to be in the HR OU
+because she is a Payroll specialist
+3. Jane cooper is currently a member of operations-user, user should be a member of
+HR-users.
+
+Based on the user being placed in the incorrect OU (operations), user was not granted
+permission to have security access to HR OU. Hence the reason the user’s computer looked
+diﬀerent from other HR teammates.
+
+
+Ticket number: NMG-0047
+Affected user: Jane Cooper (jcooper@NMG.com)
+Issue reported: Unable to access HR shared resources. Desktop policies and
+mapped drives differ from teammates.
+Root cause: Issue occurred because jane was placed in the incorrect organizational
+unit
+Fix applied: To fix the issue I moved user into the correct OU and security group to
+HR- users.
+Verification: I confirmed the issue was resolved by reviewing the users OU and the
+security group members and took screenshots.
+Date resolved: 12/25/2026
+Resolved by: Zhane Afflick Watson
