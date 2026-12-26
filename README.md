@@ -28,5 +28,5 @@ To validate the effectiveness of the workflow, I also simulated a provisioning e
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
+* Developed an RBAC matrix within Active Directory to standardize user permissions and enforce the principle of least privilege, ensuring users received access based strictly on their job roles.
+* Simulated an incorrect access provisioning scenario using a mock service ticket to demonstrate how unauthorized permissions could be identified, addressed, and prevented through a structured identity management workflow.
