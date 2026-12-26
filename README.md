@@ -1,11 +1,13 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-[Provide 3 to 5 sentences describing what was broken at Northstar Medical Group. Mention the MSP mismanagement, lack of structure, manual processes, and HIPAA risks that existed before your project.]
+The problem addressed in this project involved a fictional, rapidly growing healthcare organization called Northstar Medical Group. Initially, the company outsourced its Identity Lifecycle Management (ILM) processes to a third-party Managed Service Provider (MSP), which seemed to work well during its early stages of growth. However, as the organization expanded, significant gaps in its identity and access management practices began to emerge.
 
+Northstar lacked a formal Role-Based Access Control (RBAC) policy, resulting in user access being assigned on an ad-hoc basis rather than through standardized roles and permissions. Additionally, there were no established audit trails to track access changes or provide accountability. These shortcomings created security vulnerabilities, increased the risk of unauthorized access, and raised serious concerns regarding HIPAA compliance.
 ## Solution Overview
-[Provide 4 to 6 sentences describing what you built and how it solved the problem. Cover the new domain creation, the structural OU design, the security groups, the flat RBAC model, and how user provisioning was secured.]
+The solution involved developing a basic Identity Lifecycle Management (ILM) pipeline within Active Directory to standardize and streamline user provisioning. I created an RBAC matrix to establish role-based access requirements, ensuring users received only the permissions necessary for their assigned roles, following the principle of least privilege.
 
+To validate the effectiveness of the workflow, I also simulated a provisioning error by creating a mock service ticket in which a user was incorrectly assigned an elevated level of access. This scenario allowed me to demonstrate the importance of proper access controls, identify potential gaps in the provisioning process, and reinforce the need for accurate access assignments and accountability.
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
 
