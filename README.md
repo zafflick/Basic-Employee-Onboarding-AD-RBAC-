@@ -9,7 +9,6 @@ The solution involved developing a basic Identity Lifecycle Management (ILM) pip
 
 To validate the effectiveness of the workflow, I also simulated a provisioning error by creating a mock service ticket in which a user was incorrectly assigned an elevated level of access. This scenario allowed me to demonstrate the importance of proper access controls, identify potential gaps in the provisioning process, and reinforce the need for accurate access assignments and accountability.
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
 
 ## Tools Used
 * Windows Server
